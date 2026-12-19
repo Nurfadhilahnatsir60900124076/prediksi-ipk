@@ -11,7 +11,9 @@ st.set_page_config(
 )
 
 # Konstanta aplikasi
-MODEL_PATH = "model_ipk_pipeline.pkl"
+BASE_DIR = Path(__file__).resolve().parent
+
+MODEL_PATH = BASE_DIR / "model_ipk_pipeline.pkl"
 
 FITUR = ["IPS1", "IPS2", "IPS3"]
 
